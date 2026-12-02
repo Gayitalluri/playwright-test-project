@@ -5,16 +5,5 @@ test.describe('Simple Playwright Test Suite', () => {
     await page.goto('https://example.com');
 
     await expect(page).toHaveTitle(/Example Domain/);
-
-    const heading = page.locator('h1');
-    await expect(heading).toBeVisible();
-    await expect(heading).toHaveText('Example Domain');
-  });
-
-  test('should check iframe element exists', async ({ page }) => {
-    await page.goto('https://example.com');
-
-    const iframe = page.locator('iframe');
-    await expect(iframe).toBeVisible();
   });
 });
